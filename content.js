@@ -31,7 +31,7 @@ window.TRAVEL_JOURNAL = {
     "objectPosition": "50% 50%",
     "mobileObjectPosition": "55% 50%"
   },
-  "siteUrl": "https://europe-november-2025.chris-ingunbi.chatgpt.site",
+  "siteUrl": "https://ingunbi.github.io/2025-11-15-europe",
   "hubUrl": "https://inkwon-yeonju-travels.chris-ingunbi.chatgpt.site/#journeys",
   "notes": [
     {
