@@ -31,8 +31,8 @@ window.TRAVEL_JOURNAL = {
     "objectPosition": "50% 50%",
     "mobileObjectPosition": "55% 50%"
   },
-  "siteUrl": "https://ingunbi.github.io/2025-11-15-europe",
-  "hubUrl": "https://inkwon-yeonju-travels.chris-ingunbi.chatgpt.site/#journeys",
+  "siteUrl": "https://ingunbi.github.io/2025-11-15-europe-pages/",
+  "hubUrl": "https://ingunbi.github.io/our-travel-journal-pages/#journeys",
   "notes": [
     {
       "title": "세 나라를 잇는 아홉 날",
